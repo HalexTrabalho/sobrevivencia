@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resiliência Digital: Guia de Sobrevivência Offline</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0c;
+            color: #e2e8f0;
+        }
+
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        
+        .card-gradient {
+            background: linear-gradient(145deg, #16161a 0%, #0d0d0f 100%);
+            border: 1px solid #2d2d33;
+        }
+
+        .quiz-option:hover {
+            background-color: #1e293b;
+            border-color: #3b82f6;
+        }
+
+        .correct { background-color: #064e3b !important; border-color: #10b981 !important; }
+        .incorrect { background-color: #7f1d1d !important; border-color: #ef4444 !important; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-fade { animation: fadeIn 0.5s ease-out forwards; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Header Section -->
+    <header class="max-w-6xl mx-auto mb-16 text-center animate-fade">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-emerald-400">
+            Resiliência Digital
+        </h1>
+        <p class="text-lg text-slate-400 max-w-2xl mx-auto italic">
+            "O seu celular sem infraestrutura é apenas um tijolo caro. Transforme-o em uma ferramenta de sobrevivência real."
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto">
+        <!-- Content Sections -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div class="card-gradient p-6 rounded-2xl animate-fade">
+                <h2 class="text-2xl font-bold text-blue-400 mb-4 flex items-center">
+                    <span class="mr-2">01.</span> PocketPal AI
+                </h2>
+                <p class="text-slate-300 leading-relaxed">
+                    Permite rodar Modelos de Linguagem (LLMs) como Llama 3 ou Gemma diretamente no hardware do celular. Essencial para obter informações de primeiros socorros, botânica e engenharia improvisada sem depender de servidores externos.
+                </p>
+                <div class="mt-4 text-xs mono text-slate-500">Requisito: Mínimo 4GB RAM</div>
+            </div>
+
+            <div class="card-gradient p-6 rounded-2xl animate-fade" style="animation-delay: 0.1s">
+                <h2 class="text-2xl font-bold text-emerald-400 mb-4 flex items-center">
+                    <span class="mr-2">02.</span> Maps.me
+                </h2>
+                <p class="text-slate-300 leading-relaxed">
+                    Navegação GPS 100% offline. Ao baixar os mapas previamente, o dispositivo utiliza apenas o sinal de satélite para localização e rotas, ignorando a necessidade de torres de celular ou Wi-Fi.
+                </p>
+                <div class="mt-4 text-xs mono text-slate-500">Dica: Baixe o mapa do seu estado hoje.</div>
+            </div>
+
+            <div class="card-gradient p-6 rounded-2xl animate-fade" style="animation-delay: 0.2s">
+                <h2 class="text-2xl font-bold text-orange-400 mb-4 flex items-center">
+                    <span class="mr-2">03.</span> Bitchat & Meshtastic
+                </h2>
+                <p class="text-slate-300 leading-relaxed">
+                    Comunicação descentralizada. O Bitchat usa redes mesh via Bluetooth para curtas distâncias, enquanto o Meshtastic utiliza rádio LoRa para cobrir quilômetros, permitindo troca de mensagens sem operadoras.
+                </p>
+                <div class="mt-4 text-xs mono text-slate-500">Protocolo: Comunicação P2P Criptografada</div>
+            </div>
+
+            <div class="card-gradient p-6 rounded-2xl animate-fade" style="animation-delay: 0.3s">
+                <h2 class="text-2xl font-bold text-purple-400 mb-4 flex items-center">
+                    <span class="mr-2">04.</span> Cake Wallet
+                </h2>
+                <p class="text-slate-300 leading-relaxed">
+                    Resiliência financeira. Carteira não-custodial focada em privacidade (Monero/Bitcoin). Garante acesso a recursos em cenários de colapso bancário ou controle de capitais estatal.
+                </p>
+                <div class="mt-4 text-xs mono text-slate-500">Segurança: Chaves privadas sob seu controle</div>
+            </div>
+        </section>
+
+        <!-- Extra Info Section -->
+        <section class="mb-16 bg-slate-900/50 p-8 rounded-3xl border border-slate-800 animate-fade">
+            <h2 class="text-3xl font-bold mb-6 text-center">Privacidade Avançada</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold text-blue-300 mb-2">Mullvad VPN</h3>
+                    <p class="text-slate-400">Privacidade radical. Não armazena logs e permite pagamento anônimo via correio físico. Crucial para evitar monitoramento em zonas de instabilidade.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold text-purple-300 mb-2">Tutanota (Tuta)</h3>
+                    <p class="text-slate-400">E-mail com criptografia de ponta a ponta. Nem o provedor consegue ler suas mensagens. Uma alternativa vital ao e-mail convencional sob vigilância.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz-container" class="card-gradient p-8 rounded-3xl mb-16 animate-fade">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-white">Desafio de Sobrevivência Digital</h2>
+                <p class="text-slate-400 mt-2">Teste seus conhecimentos técnicos sobre ferramentas offline.</p>
+            </div>
+
+            <div id="quiz-app" class="space-y-8">
+                <!-- Perguntas injetadas via JS -->
+            </div>
+
+            <div class="mt-12 text-center">
+                <button id="btn-calculate" onclick="calculateScore()" class="bg-blue-600 hover:bg-blue-700 disabled:bg-slate-700 disabled:cursor-not-allowed text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105">
+                    Calcular Nota Final
+                </button>
+                <div id="result-display" class="mt-6 text-2xl font-bold hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center text-slate-500 py-10 border-t border-slate-900 mt-10">
+        <p class="mono text-sm">© Halex System&reg</p>
+    </footer>
+
+    <script>
+        // Banco de Dados de Questões (18 perguntas para garantir 40% de mudança)
+        const questionPool = [
+            { q: "Qual o requisito mínimo de RAM para rodar modelos de IA locais no PocketPal?", a: ["2GB", "4GB", "8GB", "16GB"], c: 1 },
+            { q: "O que o Maps.me utiliza para navegação sem internet?", a: ["Apenas Wi-Fi", "Dados móveis em cache", "Sinal de satélite (GPS)", "Torres de rádio AM/FM"], c: 2 },
+            { q: "Qual tecnologia o Bitchat utiliza para criar redes mesh?", a: ["Infravermelho", "Bluetooth", "Cabo Serial", "Satélite"], c: 1 },
+            { q: "O hardware do Meshtastic utiliza qual protocolo de rádio?", a: ["Wi-Fi 6", "5G Sub-6", "LoRa (Long Range)", "NFC"], c: 2 },
+            { q: "Qual a principal vantagem da Cake Wallet em crises financeiras?", a: ["Empréstimos rápidos", "Não-custodial (você tem as chaves)", "Cartão de crédito físico", "Rendimento fixo mensal"], c: 1 },
+            { q: "Por que a VPN Mullvad é considerada altamente resiliente?", a: ["É grátis", "Permite pagamento anônimo via correio", "É do Google", "Vem instalada no Windows"], c: 1 },
+            { q: "O Tutanota oferece qual tipo de proteção para e-mails?", a: ["Criptografia de ponta a ponta", "Antivírus grátis", "Backup no Google Drive", "Acesso via SMS"], c: 0 },
+            { q: "Em uma rede mesh do Bitchat, como uma mensagem chega a alguém fora do alcance?", a: ["Pela internet", "Saltando entre dispositivos intermediários", "Pela rede elétrica", "Não chega"], c: 1 },
+            { q: "Qual o alcance aproximado do Meshtastic em áreas abertas?", a: ["100 metros", "Até 30km ou mais", "Máximo 500 metros", "Não passa de 1km"], c: 1 },
+            { q: "O que significa o termo 'Smartphone Offline' no contexto do vídeo?", a: ["Celular desligado", "Independência de infraestrutura centralizada", "Celular sem bateria", "Modo Avião permanente"], c: 1 },
+            { q: "Modelos como Llama 3 no celular permitem o quê?", a: ["Mineração de cripto", "Assistência de conhecimento local", "Aumentar sinal de 4G", "Jogar online sem lag"], c: 1 },
+            { q: "Por que baixar mapas do Maps.me durante a crise é um erro?", a: ["O mapa expira", "A rede estará congestionada ou caída", "O GPS gasta mais bateria", "O mapa fica pesado"], c: 1 },
+            { q: "Qual criptomoeda é citada como foco de privacidade na Cake Wallet?", a: ["Ethereum", "Dogecoin", "Monero (XMR)", "Solana"], c: 2 },
+            { q: "O GPS do celular depende de internet para funcionar?", a: ["Sim, sempre", "Não, é um receptor de satélite", "Apenas em iPhones", "Depende do plano da operadora"], c: 1 },
+            { q: "O que o kit de resiliência digital visa combater?", a: ["Vírus de computador", "Vulnerabilidade por infraestrutura frágil", "Falta de bateria", "Fake news no Twitter"], c: 1 },
+            { q: "O Meshtastic exige qual investimento inicial aproximado no Brasil?", a: ["R$ 5.000,00+", "Gratuito", "R$ 100,00 a R$ 300,00 em hardware", "Mensalidade de R$ 50,00"], c: 2 },
+            { q: "Qual a função do 'Modo Pânico' em apps de privacidade?", a: ["Ligar para a polícia", "Apagar todos os dados com um comando", "Aumentar o volume", "Ativar o flash"], c: 1 },
+            { q: "O PocketPal AI envia seus dados para a nuvem?", a: ["Sim, para treinar", "Não, processamento é local", "Apenas com Wi-Fi ligado", "Somente metadados"], c: 1 }
+        ];
+
+        let selectedQuestions = [];
+
+        function initQuiz() {
+            const app = document.getElementById('quiz-app');
+            // Embaralha o pool e pega 10 (Garante variação de 40%+)
+            const shuffledPool = [...questionPool].sort(() => 0.5 - Math.random());
+            selectedQuestions = shuffledPool.slice(0, 10);
+
+            selectedQuestions.forEach((item, index) => {
+                const qDiv = document.createElement('div');
+                qDiv.className = 'space-y-4 border-b border-slate-800 pb-8';
+                qDiv.innerHTML = `
+                    <p class="text-xl font-semibold"><span class="text-blue-500 mr-2">Q${index + 1}.</span> ${item.q}</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3" id="q-options-${index}">
+                        ${item.a.map((opt, i) => `
+                            <button onclick="selectOption(${index}, ${i})" class="quiz-option text-left p-4 rounded-xl border border-slate-700 transition-all bg-slate-900/40 text-slate-300" data-index="${i}">
+                                ${opt}
+                            </button>
+                        `).join('')}
+                    </div>
+                `;
+                app.appendChild(qDiv);
+            });
+        }
+
+        const userAnswers = new Array(10).fill(null);
+
+        function selectOption(qIdx, optIdx) {
+            if (document.getElementById('btn-calculate').disabled) return;
+            
+            userAnswers[qIdx] = optIdx;
+            const options = document.querySelectorAll(`#q-options-${qIdx} button`);
+            options.forEach(btn => {
+                btn.classList.remove('border-blue-500', 'bg-blue-900/20');
+                if (parseInt(btn.dataset.index) === optIdx) {
+                    btn.classList.add('border-blue-500', 'bg-blue-900/20');
+                }
+            });
+        }
+
+        function calculateScore() {
+            const btn = document.getElementById('btn-calculate');
+            const resultDiv = document.getElementById('result-display');
+            let score = 0;
+
+            selectedQuestions.forEach((item, index) => {
+                const options = document.querySelectorAll(`#q-options-${index} button`);
+                const correctIdx = item.c;
+                const userIdx = userAnswers[index];
+
+                options.forEach(btn => {
+                    const idx = parseInt(btn.dataset.index);
+                    if (idx === correctIdx) btn.classList.add('correct');
+                    if (userIdx === idx && userIdx !== correctIdx) btn.classList.add('incorrect');
+                });
+
+                if (userIdx === correctIdx) score++;
+            });
+
+            btn.disabled = true;
+            resultDiv.classList.remove('hidden');
+            resultDiv.innerHTML = `Nota Final: <span class="text-blue-400">${score}/10</span>`;
+            
+            if (score >= 7) {
+                resultDiv.innerHTML += `<p class="text-sm text-emerald-400 mt-2 font-normal">Nível de Preparação: Resiliente Digital</p>`;
+            } else {
+                resultDiv.innerHTML += `<p class="text-sm text-red-400 mt-2 font-normal">Nível de Preparação: Vulnerável. Releia o guia.</p>`;
+            }
+
+            resultDiv.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        window.onload = initQuiz;
+    </script>
+</body>
+</html>
